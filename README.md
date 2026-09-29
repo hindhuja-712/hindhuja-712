@@ -92,7 +92,7 @@
 
 <div align="center">
 
-`HackUsElevate'26 — Finalist`
+`Hack Elevate'26 — Finalist`
   •  
 `NHIDE'26 — Finalist`
   •  
