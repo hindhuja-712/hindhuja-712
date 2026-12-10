@@ -22,8 +22,8 @@ jobs:
         with:
           github_user_name: hindhuja-712
           outputs: |
-            dist/github-snake.svg?color_snake=%2339FF14&color_dots=%23161B22,%23212B36,%232B465C,%230D6E8A,%2300A6C7
-            dist/github-snake-dark.svg?color_snake=%2300D9FF&color_dots=%23161B22,%23212B36,%232B465C,%230D6E8A,%2300A6C7
+            dist/github-snake.svg?color_snake=%2339FF14&color_dots=%23EEEEEE,%23D6D6D6,%23BDBDBD,%239E9E9E,%23757575
+            dist/github-snake-dark.svg?color_snake=%2300D9FF&color_dots=%23EEEEEE,%23D6D6D6,%23BDBDBD,%239E9E9E,%23757575
 
       - name: Deploy Snake
         uses: crazy-max/ghaction-github-pages@v3.1.0
