@@ -1,0 +1,90 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="300"
+     viewBox="0 0 1200 300">
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#000604"/>
+      <stop offset="50%" stop-color="#00180E"/>
+      <stop offset="100%" stop-color="#000817"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#background)"/>
+
+  <g font-family="monospace" font-size="18"
+     fill="#39FF14" opacity="0.65">
+
+    <text x="30" y="-100">1 0 1 1 0 1 0 1
+      <animate attributeName="y" from="-100" to="400"
+        dur="5s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="150" y="-200">0 1 0 1 1 0 1 0
+      <animate attributeName="y" from="-200" to="400"
+        dur="7s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="280" y="-150">1 1 0 0 1 0 1 1
+      <animate attributeName="y" from="-150" to="400"
+        dur="6s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="420" y="-250">0 1 1 0 1 0 0 1
+      <animate attributeName="y" from="-250" to="400"
+        dur="8s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="600" y="-120">1 0 1 0 1 1 0 0
+      <animate attributeName="y" from="-120" to="400"
+        dur="5.5s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="780" y="-220">0 1 0 0 1 1 0 1
+      <animate attributeName="y" from="-220" to="400"
+        dur="7s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="950" y="-180">1 0 0 1 1 0 1 0
+      <animate attributeName="y" from="-180" to="400"
+        dur="6s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="1100" y="-250">0 1 1 0 1 0 1 1
+      <animate attributeName="y" from="-250" to="400"
+        dur="8s" repeatCount="indefinite"/>
+    </text>
+
+  </g>
+
+  <g text-anchor="middle" font-family="monospace"
+     filter="url(#glow)">
+
+    <text x="600" y="95" font-size="18" fill="#00D9FF">
+      [ SYSTEM INITIALIZED ]
+    </text>
+
+    <text x="600" y="155" font-size="50"
+          font-weight="bold" fill="#39FF14">
+      HINDHUJA G.
+    </text>
+
+    <text x="600" y="195" font-size="19" fill="#FFFFFF">
+      SOFTWARE DEVELOPER | PROBLEM SOLVER
+    </text>
+
+    <text x="600" y="235" font-size="15" fill="#FF4545">
+      &gt; LEARN // BUILD // INNOVATE
+    </text>
+
+  </g>
+</svg>
