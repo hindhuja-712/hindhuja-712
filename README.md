@@ -1,195 +1,195 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hindhuja-712/hindhuja-712/main/matrix-rain.svg" width="100%" alt="Matrix Rain Banner"/>
+<img src="https://raw.githubusercontent.com/hindhuja-712/hindhuja-712/main/matrix-rain.svg" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=800&color=39FF14&center=true&vCenter=true&width=700&lines=%3E+Initializing+Developer+Profile...;%3E+Hindhuja+G.+%7C+ECE+Undergraduate;%3E+Java+%7C+DSA+%7C+React+%7C+Flutter;%3E+Building+Ideas+Into+Reality;%3E+Welcome+To+My+Digital+Workspace." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=17&duration=2500&pause=700&color=39FF14&center=true&vCenter=true&width=750&lines=%3E+ACCESSING+DEVELOPER+DATABASE...;%3E+IDENTITY+VERIFIED%3A+HINDHUJA+G.;%3E+JAVA+%7C+DSA+%7C+REACT+%7C+FLUTTER;%3E+SYSTEM+STATUS%3A+LEARNING+AND+BUILDING;%3E+WELCOME+TO+MY+MATRIX." />
 
 <br/>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-39FF14?style=for-the-badge&labelColor=050505"/>
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00D9FF?style=for-the-badge&labelColor=050505"/>
-
-<br/><br/>
-
-[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=39FF14)](https://github.com/hindhuja-712)
-[![Email](https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=FF4545)](mailto:hindhuja0712@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=hindhuja-712&style=for-the-badge&color=39FF14&label=PROFILE+VIEWS)](https://github.com/hindhuja-712)
+<img src="https://img.shields.io/badge/ROOT%40HINDHUJA-ONLINE-39FF14?style=for-the-badge&labelColor=000000"/>
+<img src="https://img.shields.io/badge/ENVIRONMENT-DEVELOPMENT-00D9FF?style=for-the-badge&labelColor=000000"/>
 
 </div>
 
 ---
-
-## `01 // WHO AM I`
-
-```bash
-┌──(hindhuja㉿developer)-[~]
-└─$ whoami
-
-NAME        : Hindhuja G.
-EDUCATION   : B.E. Electronics & Communication Engineering
-COLLEGE     : Bannari Amman Institute of Technology
-ROLE        : Aspiring Software Developer
-INTERESTS   : Software Development, DSA, AI & Technology
-MINDSET     : Learn | Build | Experiment | Improve
-
-└─$ cat mission.txt
-
-Turning curiosity into code and ideas into reality.
-```
-
-I am an ECE undergraduate passionate about software development, logical thinking, and building technology-driven solutions.
-
-- Developing problem-solving skills through **Java and DSA**.
-- Exploring frontend development with **React and JavaScript**.
-- Building mobile applications using **Flutter and Dart**.
-- Exploring backend technologies and database integration.
-- Participating in hackathons and collaborative projects.
-- Interested in AI-powered applications and emerging technologies.
-
----
-
-## `02 // TECHNICAL ARSENAL`
 
 <div align="center">
 
-### `[ PROGRAMMING LANGUAGES ]`
+# <code>01 // IDENTITY</code>
 
-<img src="https://skillicons.dev/icons?i=java,c,cpp,js,dart,python&theme=dark" />
+</div>
 
-### `[ WEB DEVELOPMENT ]`
+```text
+┌──────────────────────────────────────────────────────────┐
+│                 DEVELOPER INFORMATION                     │
+├──────────────────────────────────────────────────────────┤
+│                                                          │
+│  USERNAME      : HINDHUJA G.                              │
+│  ROLE          : ASPIRING SOFTWARE DEVELOPER              │
+│  EDUCATION     : B.E. ELECTRONICS & COMMUNICATION         │
+│  INSTITUTE     : BANNARI AMMAN INSTITUTE OF TECHNOLOGY    │
+│                                                          │
+│  INTERESTS     : JAVA, DSA, WEB, MOBILE, AI               │
+│  MINDSET       : LEARN -> BUILD -> IMPROVE                │
+│                                                          │
+└──────────────────────────────────────────────────────────┘
+```
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" />
+I am an ECE undergraduate passionate about software development, problem-solving, and creating technology-driven solutions.
 
-### `[ MOBILE / BACKEND / DATABASE ]`
+- Practicing Java and Data Structures & Algorithms.
+- Exploring frontend development with React and JavaScript.
+- Exploring mobile development using Flutter and Dart.
+- Working with Firebase, Supabase and databases.
+- Interested in AI-powered applications and modern technologies.
+- Participating in hackathons and collaborative projects.
 
-<img src="https://skillicons.dev/icons?i=flutter,firebase,supabase,mysql&theme=dark" />
+---
 
-### `[ DEVELOPER TOOLS ]`
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" />
+# <code>02 // TECHNICAL ARSENAL</code>
+
+`[ LOADED TECHNOLOGIES ]`
+
+### PROGRAMMING LANGUAGES
+
+<img src="https://skillicons.dev/icons?i=java,c,cpp,js,dart,python&theme=dark"/>
+
+### WEB DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark"/>
+
+### MOBILE / BACKEND / DATABASE
+
+<img src="https://skillicons.dev/icons?i=flutter,firebase,supabase,mysql&theme=dark"/>
+
+### DEVELOPER TOOLS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark"/>
 
 </div>
 
 ---
 
-## `03 // FEATURED PROJECTS`
+<div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+# <code>03 // PROJECT DATABASE</code>
 
-### 🟢 HACKATLAS
+`[ ACCESSING PROJECT FILES ]`
 
-**Student Hackathon Project Discovery Platform**
+</div>
 
-A platform designed to help students discover hackathon projects and explore their technology stacks through organized project information.
+### 🟢 PROJECT_01 :: HACKATLAS
 
-**Focus**
-- Project discovery
-- Technology classification
-- Structured project information
+```bash
+$ open hackatlas
+[PROJECT FOUND]
 
-**Stack**
+TYPE       : HACKATHON DISCOVERY PLATFORM
+PURPOSE    : PROJECT DISCOVERY AND CLASSIFICATION
+STACK      : REACT | JAVASCRIPT | SUPABASE
+STATUS     : PROJECT DEVELOPMENT
+```
 
-`React` `JavaScript` `Supabase`
+A student hackathon project discovery platform designed to organize projects and classify their technology stacks.
 
-</td>
-<td width="50%" valign="top">
+### 🔵 PROJECT_02 :: SMARTAGRO
 
-### 🔵 SMARTAGRO
+```bash
+$ open smartagro
+[PROJECT FOUND]
 
-**Technology-Driven Agriculture Solution**
+TYPE       : SMART AGRICULTURE
+PURPOSE    : TECHNOLOGY-DRIVEN FARMER SUPPORT
+FOCUS      : REAL-WORLD AGRICULTURAL PROBLEMS
+STATUS     : PROJECT DEVELOPMENT
+```
 
 An agriculture-focused project exploring technology-driven solutions for agricultural needs.
 
-**Focus**
-- Smart agriculture
-- Farmer support
-- Real-world problem solving
-
-**Stack**
-
-See the project repository for implemented technologies.
-
-</td>
-</tr>
-</table>
-
 ---
 
-## `04 // HACKATHONS & ACHIEVEMENTS`
+<div align="center">
 
-| EVENT | ACHIEVEMENT |
-|:---|:---|
-| 🏆 Hack Elevate '26 | Finalist |
-| 🏆 NHIDE '26 | Finalist |
-| 🏆 Shaastra '26 | Finalist |
-| 🔹 India Innovates | Participant |
+# <code>04 // ACHIEVEMENT LOGS</code>
 
-```bash
-> COMPETE
-> COLLABORATE
-> EXPERIMENT
-> LEARN
-> REPEAT
+</div>
+
+```text
+[+] HACK ELEVATE '26  -> FINALIST
+[+] NHIDE '26         -> FINALIST
+[+] SHAASTRA '26      -> FINALIST
+[+] INDIA INNOVATES   -> PARTICIPANT
 ```
 
 ---
 
-## `05 // GITHUB ANALYTICS`
-
 <div align="center">
 
+# <code>05 // GITHUB PERFORMANCE</code>
+
+`[ ANALYZING CONTRIBUTION DATA ]`
+
 <a href="https://github.com/hindhuja-712">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hindhuja-712&show_icons=true&hide_border=true&bg_color=050505&title_color=39FF14&icon_color=00D9FF&text_color=E5E7EB&ring_color=39FF14&rank_icon=github"/>
-
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=hindhuja-712&show_icons=true&hide_border=true&bg_color=000000&title_color=39FF14&icon_color=00D9FF&text_color=FFFFFF&ring_color=39FF14"/>
 </a>
 
 <a href="https://github.com/hindhuja-712">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hindhuja-712&layout=compact&hide_border=true&bg_color=050505&title_color=00D9FF&text_color=E5E7EB"/>
-
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hindhuja-712&layout=compact&hide_border=true&bg_color=000000&title_color=00D9FF&text_color=FFFFFF"/>
 </a>
 
-<br/><br/>
+<br/>
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=hindhuja-712&hide_border=true&background=050505&ring=39FF14&fire=FF4545&currStreakLabel=39FF14&sideLabels=00D9FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777"/>
+<img width="80%" src="https://streak-stats.demolab.com/?user=hindhuja-712&hide_border=true&background=000000&ring=39FF14&fire=FF4545&currStreakLabel=39FF14&sideLabels=00D9FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777"/>
 
 </div>
 
 ---
 
-## `06 // CONTRIBUTION MATRIX`
-
 <div align="center">
 
-### `> TRACKING DEVELOPMENT ACTIVITY`
+# <code>06 // CONTRIBUTION MATRIX</code>
 
-<img src="https://raw.githubusercontent.com/hindhuja-712/hindhuja-712/output/github-snake.svg" width="100%" alt="Contribution Snake"/>
+`[ TRACKING DEVELOPER ACTIVITY ]`
+
+<img src="https://raw.githubusercontent.com/hindhuja-712/hindhuja-712/output/github-snake.svg" width="100%"/>
 
 </div>
 
 ---
 
-## `07 // CURRENTLY EXPLORING`
+<div align="center">
 
-| DOMAIN | CURRENT FOCUS |
-|:---|:---|
-| 💻 DSA | Arrays, Strings, Hash Maps, Linked Lists |
-| 🌐 Web | JavaScript, React, Responsive UI |
-| 📱 Mobile | Flutter and Dart |
-| 🗄️ Backend | Firebase, Supabase, MySQL |
-| 🤖 AI | AI-powered application development |
+# <code>07 // CURRENT OPERATIONS</code>
+
+</div>
+
+```bash
+$ cat current_learning.txt
+
+[01] JAVA & DATA STRUCTURES
+[02] ARRAYS | STRINGS | HASH MAPS | LINKED LISTS
+[03] JAVASCRIPT & REACT
+[04] FLUTTER & DART
+[05] FIREBASE & SUPABASE
+[06] AI-POWERED APPLICATION DEVELOPMENT
+
+[STATUS] CONTINUOUS LEARNING...
+```
 
 ---
 
-## `08 // BEYOND THE TERMINAL`
+<div align="center">
+
+# <code>08 // BEYOND THE MATRIX</code>
+
+</div>
 
 - Solving programming challenges and strengthening logical thinking.
 - Experimenting with creative UI and web experiences.
-- Exploring technology-driven solutions to real-world problems.
+- Exploring solutions to real-world problems.
 - Participating in technical events and collaborative projects.
 - Learning new technologies through consistent practice.
 
@@ -197,26 +197,31 @@ See the project repository for implemented technologies.
 
 <div align="center">
 
-## `09 // ESTABLISH CONNECTION`
+# <code>09 // ESTABLISH CONNECTION</code>
 
-**Have an idea? Let's build something meaningful.**
+```text
+┌──────────────────────────────────────────┐
+│           CONNECTION REQUEST             │
+├──────────────────────────────────────────┤
+│                                          │
+│  COLLABORATION  : OPEN                   │
+│  HACKATHONS     : OPEN                   │
+│  LEARNING       : ALWAYS                 │
+│  NETWORKING     : OPEN                   │
+│                                          │
+└──────────────────────────────────────────┘
+```
 
-Open to collaborations, hackathons, learning opportunities, and connecting with fellow developers.
+[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=39FF14)](https://github.com/hindhuja-712)
+
+[![Email](https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=FF4545)](mailto:hindhuja0712@gmail.com)
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/EXPLORE_REPOSITORIES-000000?style=for-the-badge&logo=github&logoColor=39FF14)](https://github.com/hindhuja-712)
+<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=000000&text=KEEP%20BUILDING&fontColor=39FF14&fontSize=30"/>
 
-[![Email](https://img.shields.io/badge/GET_IN_TOUCH-000000?style=for-the-badge&logo=gmail&logoColor=FF4545)](mailto:hindhuja0712@gmail.com)
+**`[ SYSTEM MESSAGE: CURIOSITY IS THE KEY ]`**
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:000000,40:001B33,75:003B2A,100:001A0A" width="100%"/>
-
-### <code> SYSTEM MESSAGE: KEEP BUILDING </code>
-
-**LEARN. CODE. DEBUG. INNOVATE.**
-
-<sub>Designed & built by Hindhuja G. | 2026</sub>
+<sub>HINDHUJA G. | DEVELOPER PROFILE | 2026</sub>
 
 </div>
