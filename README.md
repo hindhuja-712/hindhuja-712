@@ -1,9 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:000000,30:002B20,65:003F46,100:000000&text=HINDHUJA%20G.&fontSize=85&fontColor=39FF14&animation=twinkling&stroke=00D9FF&strokeWidth=2&desc=ENGINEERING%20THE%20FUTURE%20ONE%20COMMIT%20AT%20A%20TIME&descSize=15&descColor=00D9FF&descAlignY=75" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:000000,30:002B20,65:003F46,100:000000&text=HINDHUJA%20G&fontSize=85&fontColor=39FF14&animation=twinkling&stroke=00D9FF&strokeWidth=2&desc=ENGINEERING%20THE%20FUTURE%20ONE%20COMMIT%20AT%20A%20TIME&descSize=15&descColor=00D9FF&descAlignY=75" width="100%"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=800&color=39FF14&center=true&vCenter=true&width=850&lines=%3E+BOOTING+DEVELOPER+PROFILE...;%3E+HELLO%2C+WORLD!+I'M+HINDHUJA;%3E+ECE+STUDENT+%7C+TECH+EXPLORER;%3E+BUILDING+IDEAS+INTO+REALITY;%3E+THE+FUTURE+IS+UNDER+CONSTRUCTION..." />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=800&color=39FF14&center=true&vCenter=true&width=850&lines=%3E+BOOTING+DEVELOPER+PROFILE...;%3E+HELLO%2C+WORLD!+I'M+HINDHUJA+G;%3E+ECE+STUDENT+%7C+TECH+EXPLORER;%3E+BUILDING+IDEAS+INTO+REALITY;%3E+THE+FUTURE+IS+UNDER+CONSTRUCTION..." />
 
 <br/>
 
@@ -29,7 +29,7 @@
 
 ### WHO AM I?
 
-Hey! I'm **Hindhuja G.**, an Electronics and Communication Engineering student at **Bannari Amman Institute of Technology**.
+Hey! I'm **Hindhuja G**, an Electronics and Communication Engineering student at **Bannari Amman Institute of Technology**.
 
 I enjoy exploring the intersection of software, electronics and emerging technologies.
 
@@ -168,7 +168,16 @@ A technology-focused project designed to support farmers with smarter agricultur
 </td>
 <td align="center" width="25%">
 
-<img src="https://img.shields.io/badge/04-PARTICIPANT-00D9FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/04-FINALIST-FF3131?style=for-the-badge"/>
+
+**Fixforward**
+
+</td>
+</tr>
+<tr>
+<td colspan="4" align="center">
+
+<img src="https://img.shields.io/badge/05-PARTICIPANT-00D9FF?style=for-the-badge"/>
 
 **India Innovates**
 
@@ -214,7 +223,7 @@ A technology-focused project designed to support farmers with smarter agricultur
 
 ### `07 — CONTRIBUTION MATRIX`
 
-<img src="https://raw.githubusercontent.com/hindhuja-712/hindhuja-712/output/github-snake.svg" width="100%" alt="GitHub contribution snake"/>
+<img src="https://raw.githubusercontent.com/hindhuja-712/hindhuja-712/output/github-snake.svg" width="100%" alt="Dark grey and blue contribution squares with neon green snake"/>
 
 </div>
 
