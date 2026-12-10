@@ -1,161 +1,147 @@
-# 👋 Hi, I'm Hindhuja G.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:5B21B6,100:0891B2&height=200&section=header&text=Hindhuja%20G.&fontSize=55&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Aspiring%20Software%20Developer&descAlignY=58&descSize=18" width="100%" alt="Hindhuja G. profile banner" />
+# HINDHUJA G.
 
-### 💻 Aspiring Software Developer | Problem Solver | Lifelong Learner
+### Aspiring Software Developer | ECE Undergraduate
 
-*Building ideas into practical solutions, one line of code at a time.*
+Building practical solutions through code, creativity, and continuous learning.
 
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=16&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Java+%7C+Data+Structures+%26+Algorithms;Web+Development+%7C+React+%7C+JavaScript;Flutter+%7C+Firebase+%7C+Supabase;Exploring+AI+and+Modern+Technologies" alt="Animated introduction" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hindhuja-712)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hindhuja0712@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/hindhuja-712)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hindhuja0712@gmail.com)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## 01 / ABOUT ME
 
-- 🎓 Pursuing **B.E. in Electronics and Communication Engineering** at Bannari Amman Institute of Technology.
-- 💡 Interested in software development, problem-solving, and building useful applications.
-- 🧠 Practicing **Java, Data Structures and Algorithms**, and coding challenges.
-- 🌐 Exploring modern web development with **HTML, CSS, JavaScript, and React**.
-- 📱 Exploring mobile application development with **Flutter and Dart**.
-- 🗄️ Working with backend services and database integration using **Firebase and Supabase**.
-- 🚀 Enjoy participating in hackathons, collaborating on projects, and exploring new technologies.
+I'm pursuing a **B.E. in Electronics and Communication Engineering** at **Bannari Amman Institute of Technology**.
 
-> **My approach:** Learn continuously, build consistently, and improve with every challenge.
+I am passionate about software development, problem-solving, and building applications that solve real-world challenges.
+
+- Currently practicing **Java, Data Structures & Algorithms**.
+- Exploring **Web Development** with HTML, CSS, JavaScript and React.
+- Exploring **Mobile Development** using Flutter and Dart.
+- Working with **Firebase, Supabase and MySQL**.
+- Interested in AI-powered applications and modern technologies.
+- Enjoy participating in hackathons and collaborative projects.
 
 ---
 
-## 🛠️ Tech Stack
+## 02 / TECHNICAL SKILLS
 
 <div align="center">
 
-### 💻 Programming Languages
+**PROGRAMMING LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=java,c,cpp,js,dart,python&theme=dark" alt="Programming languages" />
+<img src="https://skillicons.dev/icons?i=java,c,cpp,js,dart,python&theme=dark" />
 
-### 🌐 Web Development
+**FRONTEND DEVELOPMENT**
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" alt="Web development technologies" />
+<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" />
 
-### 📱 Mobile, Backend & Databases
+**MOBILE, BACKEND & DATABASES**
 
-<img src="https://skillicons.dev/icons?i=flutter,firebase,supabase,mysql&theme=dark" alt="Mobile, backend and database technologies" />
+<img src="https://skillicons.dev/icons?i=flutter,firebase,supabase,mysql&theme=dark" />
 
-### ⚙️ Developer Tools
+**DEVELOPER TOOLS**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Developer tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" />
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 03 / FEATURED PROJECTS
 
-### 🪄 HackAtlas
+### 01. HackAtlas
+**Student Hackathon Project Discovery Platform**
 
-A student hackathon project discovery platform designed to organize projects and classify their technology stacks.
+A platform designed to help students discover hackathon projects and explore their technology stacks through organized project information.
 
-- **Focus:** Project discovery, technology taxonomy, and structured project information.
-- **Technologies:** React, JavaScript, and Supabase, depending on the implemented features.
+- Focus: Project discovery and technology classification.
+- Stack: React, JavaScript, Supabase (based on implemented features).
 
-### 🌱 SmartAgro
+### 02. SmartAgro
+**Technology-Driven Agriculture Solution**
 
-An agriculture-focused project exploring technology-driven solutions for agricultural needs.
+An agriculture-focused project exploring how technology can support farmers and improve agricultural practices.
 
-- **Focus:** Smart agriculture and practical problem-solving.
-- **Technologies:** Refer to the project repository for the implemented stack.
-
-> Explore my GitHub repositories for project code, implementation details, and updates.
+- Focus: Smart agriculture and practical problem-solving.
+- Stack: See the project repository for implemented technologies.
 
 ---
 
-## 🏆 Hackathons & Milestones
+## 04 / HACKATHONS & ACHIEVEMENTS
 
-<div align="center">
-
-| 🏅 Event | 🎯 Achievement |
-|---|---|
+| EVENT | ACHIEVEMENT |
+|:---|:---|
 | Hack Elevate '26 | Finalist |
 | NHIDE '26 | Finalist |
 | Shaastra '26 | Finalist |
 | India Innovates | Participant |
 
-</div>
-
-*Learning through competition, teamwork, experimentation, and feedback.*
+*Learning through competition, teamwork, experimentation and feedback.*
 
 ---
 
-## 📈 My Coding Journey
+## 05 / GITHUB ANALYTICS
 
 <div align="center">
 
 <a href="https://github.com/hindhuja-712">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=hindhuja-712&show_icons=true&hide_border=true&theme=transparent&title_color=8B5CF6&icon_color=8B5CF6&text_color=808080&rank_icon=github" alt="GitHub profile statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=hindhuja-712&show_icons=true&hide_border=true&theme=transparent&title_color=8B5CF6&icon_color=8B5CF6" />
 </a>
+
 <a href="https://github.com/hindhuja-712">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hindhuja-712&layout=compact&hide_border=true&theme=transparent&title_color=8B5CF6&text_color=808080" alt="Most used programming languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hindhuja-712&layout=compact&hide_border=true&theme=transparent&title_color=8B5CF6" />
 </a>
 
 <br/>
 
-<img width="65%" src="https://streak-stats.demolab.com/?user=hindhuja-712&theme=transparent&hide_border=true&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6" alt="GitHub contribution streak" />
+<img width="65%" src="https://streak-stats.demolab.com/?user=hindhuja-712&theme=transparent&hide_border=true&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6" />
 
 </div>
 
 ---
 
-## 🌱 Currently Exploring
+## 06 / CURRENTLY LEARNING
 
-<div align="center">
-
-| Area | Focus |
-|---|---|
-| 💻 DSA | Arrays, strings, hash maps, linked lists, and problem-solving |
-| 🌐 Web Development | JavaScript, React, responsive UI, and modern frontend workflows |
-| 🗄️ Backend | Supabase, Firebase, databases, and application integration |
-| 📱 Mobile Development | Flutter and Dart |
-| 🤖 AI-powered Development | Exploring AI tools to build, test, and improve applications |
-
-</div>
+| AREA | FOCUS |
+|:---|:---|
+| DSA | Arrays, Strings, Hash Maps, Linked Lists |
+| Web Development | JavaScript, React, Responsive UI |
+| Backend | Firebase, Supabase, Database Integration |
+| Mobile Development | Flutter and Dart |
+| AI Development | AI tools for application development and testing |
 
 ---
 
-## 🎯 Beyond the Code
+## 07 / BEYOND CODING
 
-- 🧩 Enjoy solving coding problems and learning new algorithms.
-- 🎨 Love experimenting with UI design and creative website ideas.
-- ⚡ Interested in how technology can solve real-world problems.
-- 🌱 Believe in consistency, curiosity, and learning from mistakes.
-- ✨ Always looking for opportunities to collaborate, build, and grow.
-
----
-
-<div align="center">
-
-## 💜 My Developer Philosophy
-
-**Explore → Learn → Build → Test → Improve**
-
-*Every project is an opportunity to learn something new.*
+- Solving programming challenges and improving logical thinking.
+- Experimenting with UI design and creative website ideas.
+- Exploring technology-driven solutions to real-world problems.
+- Participating in technical events and collaborative projects.
+- Learning continuously through practice and experimentation.
 
 ---
 
-## 🤝 Let's Connect!
+## 08 / LET'S CONNECT
 
 I'm open to learning opportunities, collaborative projects, hackathons, and connecting with fellow developers.
 
-[![Explore My Repositories](https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hindhuja-712)
-[![Let's Connect](https://img.shields.io/badge/Let's%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hindhuja0712@gmail.com)
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:5B21B6,100:0891B2&height=100&section=footer" width="100%" alt="Footer banner" />
+[![GitHub](https://img.shields.io/badge/EXPLORE_MY_GITHUB-181717?style=for-the-badge&logo=github)](https://github.com/hindhuja-712)
 
-*“Stay curious. Keep building. Never stop growing.”* 💜
+[![Email](https://img.shields.io/badge/CONTACT_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hindhuja0712@gmail.com)
+
+<br/>
+
+**LEARN. BUILD. EXPLORE. IMPROVE.**
+
+*Every line of code is a step forward.*
 
 </div>
