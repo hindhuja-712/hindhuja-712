@@ -1,135 +1,228 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=27&duration=2500&pause=900&color=39FF14&center=true&vCenter=true&width=850&lines=INITIALIZING+HINDHUJA.exe...;HELLO+WORLD!+I'M+HINDHUJA+G.;ECE+STUDENT+%7C+DEVELOPER+%7C+TECH+ENTHUSIAST;CODE.+BREAK.+DEBUG.+REPEAT.;WELCOME+TO+MY+DIGITAL+SPACE." />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:000000,30:002B20,65:003F46,100:000000&text=HINDHUJA%20G.&fontSize=85&fontColor=39FF14&animation=twinkling&stroke=00D9FF&strokeWidth=2&desc=ENGINEERING%20THE%20FUTURE%20ONE%20COMMIT%20AT%20A%20TIME&descSize=15&descColor=00D9FF&descAlignY=75" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:003B2F,100:001A33&height=180&section=header&text=HINDHUJA%20G&fontSize=65&fontColor=39FF14&animation=fadeIn&fontAlignY=55&stroke=00D9FF&strokeWidth=1" width="100%"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=800&color=39FF14&center=true&vCenter=true&width=850&lines=%3E+BOOTING+DEVELOPER+PROFILE...;%3E+HELLO%2C+WORLD!+I'M+HINDHUJA;%3E+ECE+STUDENT+%7C+TECH+EXPLORER;%3E+BUILDING+IDEAS+INTO+REALITY;%3E+THE+FUTURE+IS+UNDER+CONSTRUCTION..." />
+
+<br/>
+
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-39FF14?style=flat-square&labelColor=050505"/>
+<img src="https://img.shields.io/badge/CREATIVITY-UNLIMITED-00D9FF?style=flat-square&labelColor=050505"/>
+<img src="https://img.shields.io/badge/STATUS-LEARNING-FF3131?style=flat-square&labelColor=050505"/>
 
 </div>
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  SYSTEM STATUS : ONLINE                                       │
-│  USER         : HINDHUJA G.                                   │
-│  DOMAIN       : ELECTRONICS & COMMUNICATION ENGINEERING       │
-│  LOCATION     : INDIA                                         │
-│  CURRENT MODE : LEARNING / BUILDING / EXPLORING               │
-└──────────────────────────────────────────────────────────────┘
-```
+---
 
-## `01 // WHO_AM_I`
+<div align="center">
 
-```bash
-$ whoami
-> Hindhuja G.
+### `01 — THE HUMAN BEHIND THE CODE`
 
-$ education
-> B.E. Electronics and Communication Engineering
-> Bannari Amman Institute of Technology
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Not+just+writing+code.;Creating.+Experimenting.+Innovating.;Every+problem+has+a+solution." />
 
-$ mission
-> Turning ideas into working projects.
-> Learning by building and solving problems.
-> Exploring software, AI and emerging technologies.
-```
+</div>
 
-## `02 // CURRENT_OPERATIONS`
+<table>
+<tr>
+<td width="58%" valign="top">
 
-<img align="right" width="290" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+### WHO AM I?
 
-```yaml
-currently_learning:
-  - Data Structures & Algorithms
-  - Java Programming
-  - Web Development
-  - Artificial Intelligence
+Hey! I'm **Hindhuja G.**, an Electronics and Communication Engineering student at **Bannari Amman Institute of Technology**.
 
-currently_exploring:
-  - React.js
-  - Flutter
-  - Backend Development
-  - Database Systems
+I enjoy exploring the intersection of software, electronics and emerging technologies.
 
-mindset:
-  - Build
-  - Experiment
-  - Debug
-  - Improve
-```
+I believe in learning by doing, building projects, solving problems and continuously improving.
 
-<br clear="right"/>
+**MY DEVELOPER DNA**
 
-## `03 // TECH_ARMORY`
+- Problem-solving mindset
+- Curious about new technologies
+- Interested in software and AI
+- Learning through hands-on projects
+- Always ready for a new challenge
 
-**LANGUAGES**
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,dart&theme=dark"/>
-</p>
+</td>
+<td width="42%" align="center" valign="middle">
 
-**FRONTEND & MOBILE**
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,vite,flutter&theme=dark"/>
-</p>
+<img src="https://media.giphy.com/media/3o7qE1YN7aBOFPRw8E/giphy.gif" width="260"/>
 
-**DATABASE & TOOLS**
-<p>
-<img src="https://skillicons.dev/icons?i=firebase,supabase,mysql,git,github,vscode,vercel&theme=dark"/>
-</p>
+**CURRENT MODE**
 
-## `04 // PROJECT_DATABASE`
+`BUILD → TEST → DEBUG → REPEAT`
 
-<details>
-<summary><b>▶ PROJECT_001 : HACKATLAS</b></summary>
+</td>
+</tr>
+</table>
 
-**Hackathon Discovery & Classification Platform**
+---
+
+<div align="center">
+
+### `02 — TECHNOLOGY UNIVERSE`
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=2500&pause=900&color=39FF14&center=true&vCenter=true&width=600&lines=My+tools.+My+experiments.+My+possibilities." />
+
+</div>
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+**01 / LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,dart&theme=dark&perline=3"/>
+
+</td>
+<td align="center" width="33%">
+
+**02 / DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,flutter&theme=dark&perline=3"/>
+
+</td>
+<td align="center" width="33%">
+
+**03 / ECOSYSTEM**
+
+<img src="https://skillicons.dev/icons?i=firebase,supabase,mysql,git,github,vscode,vercel&theme=dark&perline=3"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### `03 — PROJECTS FROM THE LAB`
+
+<sub>Ideas are easy. Turning them into working systems is the real challenge.</sub>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:003B2F,100:001A33&text=HACKATLAS&fontColor=39FF14&fontSize=22&fontAlign=50"/>
+
+**Hackathon Discovery Platform**
 
 A platform designed to help students discover and explore hackathon opportunities.
 
-`TECH`: React | JavaScript | Supabase
+**TECH STACK**
 
-</details>
+`React` `JavaScript` `Supabase`
 
-<details>
-<summary><b>▶ PROJECT_002 : SMARTAGRO</b></summary>
+</td>
+<td width="50%" valign="top">
 
-**AI-Powered Smart Crop Farming and Farmer Support System**
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:001A33,100:3B1010&text=SMARTAGRO&fontColor=00D9FF&fontSize=22&fontAlign=50"/>
+
+**AI-Powered Smart Crop Farming**
 
 A technology-focused project designed to support farmers with smarter agricultural solutions.
 
-</details>
+**FOCUS**
 
-## `05 // ACHIEVEMENT_LOGS`
+`AI` `Agriculture` `Smart Farming`
 
-```diff
-+ Hack Elevate '26  - Finalist
-+ NHIDE '26         - Finalist
-+ Shaastra '26      - Finalist
-+ India Innovates   - Participant
-```
+</td>
+</tr>
+</table>
 
-## `06 // GITHUB_ACTIVITY`
+---
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=hindhuja-712&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=050A08&title_color=39FF14&icon_color=00D9FF&text_color=E0FFE8" width="48%"/>
+### `04 — ACHIEVEMENT TIMELINE`
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hindhuja-712&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=050A08&title_color=39FF14&text_color=E0FFE8" width="42%"/>
-
-<img src="https://streak-stats.demolab.com?user=hindhuja-712&theme=chartreuse-dark&hide_border=true&background=050A08&ring=39FF14&fire=FF3131&currStreakLabel=00D9FF" width="75%"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=15&duration=2500&pause=1000&color=FF3131&center=true&vCenter=true&width=650&lines=Milestones+are+proof+of+progress.;Every+experience+is+another+level+unlocked." />
 
 </div>
 
-## `07 // CONTRIBUTION_MATRIX`
+<table>
+<tr>
+<td align="center" width="25%">
+
+<img src="https://img.shields.io/badge/01-FINALIST-FF3131?style=for-the-badge"/>
+
+**Hack Elevate '26**
+
+</td>
+<td align="center" width="25%">
+
+<img src="https://img.shields.io/badge/02-FINALIST-FF3131?style=for-the-badge"/>
+
+**NHIDE '26**
+
+</td>
+<td align="center" width="25%">
+
+<img src="https://img.shields.io/badge/03-FINALIST-FF3131?style=for-the-badge"/>
+
+**Shaastra '26**
+
+</td>
+<td align="center" width="25%">
+
+<img src="https://img.shields.io/badge/04-PARTICIPANT-00D9FF?style=for-the-badge"/>
+
+**India Innovates**
+
+</td>
+</tr>
+</table>
+
+---
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hindhuja-712/hindhuja-712/output/github-snake.svg" width="100%" alt="Contribution snake"/>
+### `05 — CURRENT MISSIONS`
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=Leveling+up+my+developer+skills...;One+concept+at+a+time.;One+project+at+a+time." />
 
 </div>
 
-## `08 // ESTABLISH_CONNECTION`
+| Mission | Progress focus |
+|:--|:--|
+| `DSA` | Arrays, Strings, Hash Maps, Linked Lists |
+| `JAVA` | Programming and problem solving |
+| `WEB` | React and JavaScript |
+| `MOBILE` | Flutter and Dart |
+| `AI` | Exploring AI-powered applications |
+
+---
 
 <div align="center">
+
+### `06 — GITHUB COMMAND CENTER`
+
+<img src="https://github-readme-stats.vercel.app/api?username=hindhuja-712&show_icons=true&hide_border=true&bg_color=050A08&title_color=39FF14&icon_color=00D9FF&text_color=E0FFE8&include_all_commits=true" width="49%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hindhuja-712&layout=compact&hide_border=true&bg_color=050A08&title_color=39FF14&text_color=E0FFE8" width="42%"/>
+
+<img src="https://streak-stats.demolab.com?user=hindhuja-712&theme=dark&hide_border=true&background=050A08&ring=39FF14&fire=FF3131&currStreakLabel=00D9FF" width="75%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### `07 — CONTRIBUTION MATRIX`
+
+<img src="https://raw.githubusercontent.com/hindhuja-712/hindhuja-712/output/github-snake.svg" width="100%" alt="GitHub contribution snake"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### `08 — CONNECT TO MY NETWORK`
 
 <a href="mailto:hindhuja0712@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-00D9FF?style=for-the-badge&logo=gmail&logoColor=black"/>
@@ -141,8 +234,8 @@ A technology-focused project designed to support farmers with smarter agricultur
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Thanks+for+accessing+my+profile!;The+next+commit+is+always+better.;Keep+learning.+Keep+building." />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=700&lines=CONNECTION+ESTABLISHED.;THANKS+FOR+VISITING+MY+PROFILE.;SEE+YOU+IN+THE+NEXT+COMMIT!" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B2F,100:001A33&height=120&section=footer" width="100%"/>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001A33,50:003B2F,100:000000&height=100&section=footer" width="100%"/>
