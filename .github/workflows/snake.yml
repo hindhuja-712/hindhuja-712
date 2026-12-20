@@ -17,15 +17,15 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Contribution Snake
-        uses: Platane/snk/svg-only@v3
+      - name: Generate Snake
+        uses: Platane/snk@v3
         with:
           github_user_name: hindhuja-712
           outputs: |
-            dist/github-snake.svg?color_snake=%2339FF14&color _dots=%23EEEEEE,%23D6D6D6,%23BDBDBD,%239E9E9E,%23757575
-            dist/github-snake-dark.svg?color_snake=%2300D9FF&color_dots=%23EEEEEE,%23D6D6D6,%23BDBDBD,%239E9E9E,%23757575
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Deploy Snake
+      - name: Push Snake to Output Branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
