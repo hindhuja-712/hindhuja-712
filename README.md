@@ -39,9 +39,7 @@ Passionate about Artificial Intelligence, Software Development<br/>and building 
 
 ### 📁 Featured Projects
 
-**💻 AI Laptop Productivity Tracker**
-<br/>An intelligent laptop monitoring application that tracks laptop activity and productivity.
-<br/>🔗 [View Project](https://github.com/hindhuja-712/AI_LAPTOP_ACTIVITY_PRODUCTIVITY)
+**💻 AI Laptop Productivity Tracker** 🔗 [View Project](https://github.com/hindhuja-712/AI_LAPTOP_ACTIVITY_PRODUCTIVITY)
 
 **🧩 FixForward** &nbsp;|&nbsp; 🔗 [View Project](https://github.com/hindhuja-712/FixForwardZypher)
 
