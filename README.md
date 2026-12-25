@@ -72,7 +72,7 @@ Passionate about Artificial Intelligence, Software Development<br/>and building 
 **Database & Tools**
 <br/>
 <img src="https://img.shields.io/badge/Supabase-7FE0A8?style=flat&logo=supabase&logoColor=black"/>
-<img src="https://img.shields.io/badge/SQLite-8FA9C4?style=flat&logo=sqlite&logoColor=black"/>
+<img src="https://img.shields.io/badge/MySQL-8FA9C4?style=flat&logo=sqlite&logoColor=black"/>
 <img src="https://img.shields.io/badge/Streamlit-FF9494?style=flat&logo=streamlit&logoColor=black"/>
 <img src="https://img.shields.io/badge/Git-FFA58C?style=flat&logo=git&logoColor=black"/>
 <img src="https://img.shields.io/badge/GitHub-B5B5B5?style=flat&logo=github&logoColor=black"/>
